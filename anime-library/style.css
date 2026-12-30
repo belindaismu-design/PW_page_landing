@@ -55,7 +55,7 @@ button.pressed,.btn.pressed{transform:translateY(4px);box-shadow:inset 0 3px 6px
 .spine.pressed,.spine.pressed[aria-pressed="true"]{transform:translateY(-10px) scale(.96)}
 #menu{display:none}
 @media (max-width:760px){#menu{display:inline-block}}
- 
+
 /* Decorative anime-style background */
 body::before{content:"";position:fixed;inset:0;z-index:-1;background:url("background.svg") center/cover no-repeat;opacity:.2;pointer-events:none}
 :root[data-theme="dark"] body::before{opacity:.16}
