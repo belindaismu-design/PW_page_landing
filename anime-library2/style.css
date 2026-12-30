@@ -61,8 +61,8 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:url("backgr
 :root[data-theme="dark"] body::before{opacity:.16}
  
 /* One background per book */
-body[data-bg="1"]::before{background-image:url("Dark gathering.svg")}
-body[data-bg="2"]::before{background-image:url("mairuma.svg")}
-body[data-bg="3"]::before{background-image:url("yohaji.svg")}
-body[data-bg="4"]::before{background-image:url("kemono jihen.svg")}
-body[data-bg="5"]::before{background-image:url("pmmm.svg")}
+body[data-bg="1"]::before{background-image:url("bg-dark-gathering.jpg")}
+body[data-bg="2"]::before{background-image:url("bg-mairuma.jpg")}
+body[data-bg="3"]::before{background-image:url("bg-yohaji.jpg")}
+body[data-bg="4"]::before{background-image:url("bg-kemono-jihen.jpg")}
+body[data-bg="5"]::before{background-image:url("bg-pmmm.jpg")}

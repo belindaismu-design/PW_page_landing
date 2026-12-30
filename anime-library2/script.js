@@ -106,6 +106,5 @@ document.querySelectorAll("button, .btn").forEach((el) => {
 
 // 8. Change the background when a book is clicked
 spines.forEach((spine, i) => {
-  new Image().src = "bg-" + (i + 1) + ".svg"; // preload
   spine.addEventListener("click", () => { document.body.dataset.bg = String(i + 1); });
 });
