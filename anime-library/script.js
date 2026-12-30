@@ -89,3 +89,17 @@ form.addEventListener("submit", (e) => {
 });
 
 $("#year").textContent = new Date().getFullYear();
+
+// 7. Pressed-button effect for mouse, touch and keyboard
+function release() {
+  document.querySelectorAll(".pressed").forEach((el) => el.classList.remove("pressed"));
+}
+document.querySelectorAll("button, .btn").forEach((el) => {
+  el.addEventListener("pointerdown", () => el.classList.add("pressed"));
+  el.addEventListener("pointerleave", release);
+  el.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || (e.key === " " && el.tagName === "BUTTON")) el.classList.add("pressed");
+  });
+  el.addEventListener("blur", release);
+});
+["pointerup", "pointercancel", "keyup"].forEach((type) => document.addEventListener(type, release));
