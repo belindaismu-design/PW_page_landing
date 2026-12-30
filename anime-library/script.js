@@ -84,7 +84,7 @@ form.addEventListener("submit", (e) => {
   email.setAttribute("aria-invalid", String(badEmail));
   if (badName) { status.textContent = "Enter your name (at least 2 characters)."; name.focus(); return; }
   if (badEmail) { status.textContent = "Enter a valid email, like you@example.com."; email.focus(); return; }
-  status.textContent = "Welcome, " + name.value.trim() + "! Your demo library card is ready.";
+  status.textContent = "Welcome, " + name.value.trim() + "! Your library card is ready.";
   form.reset();
 });
 
