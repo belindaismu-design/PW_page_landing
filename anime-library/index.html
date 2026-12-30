@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tsukiyo Anime Library</title>
+<meta name="description" content="Browse, track and save anime series in one cozy online library.">
+<link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <nav class="wrap" aria-label="Main">
+  <a class="logo" href="#home">🌙 Tsukiyo Library</a>
+  <ul class="links" id="links">
+   <li><a href="#features">Features</a></li>
+   <li><a href="#community">Community</a></li>
+   <li><a href="#join">Join</a></li>
+  </ul>
+  <button type="button" id="theme" aria-pressed="false">Dark mode</button>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+ </nav>
+</header>
+
+<main>
+ <section class="wrap hero" id="home">
+  <div>
+   <h1>Your next favorite anime is on this shelf</h1>
+   <p>Discover series, track every episode and build a collection that feels like your own.</p>
+   <a class="btn primary" href="#join">Get your library card</a>
+  </div>
+  <div>
+   <div class="shelf" id="shelf" role="group" aria-label="Featured series">
+    <button type="button" class="spine" style="--c:#ff5d8f;--h:250px" data-info="A sky courier delivers letters between floating islands. Adventure, 24 episodes.">Cloud Post</button>
+    <button type="button" class="spine" style="--c:#6fd3f5;--h:220px" data-info="A shy student joins a late-night radio club. Slice of life, 12 episodes.">Midnight FM</button>
+    <button type="button" class="spine" style="--c:#ffd23f;--h:265px" data-info="Rival cooks battle for the last ramen stall in town. Comedy, 13 episodes.">Broth Kings</button>
+    <button type="button" class="spine" style="--c:#b9a6ff;--h:235px" data-info="An apprentice mage restores forgotten spellbooks. Fantasy, 26 episodes.">Ink Witch</button>
+    <button type="button" class="spine" style="--c:#8ee6a8;--h:205px" data-info="A retired pilot rebuilds a giant robot to farm rice. Mecha, 12 episodes.">Iron Harvest</button>
+   </div>
+   <p id="preview" aria-live="polite">Pick a book spine to peek inside.</p>
+  </div>
+ </section>
+
+ <section class="wrap" id="features">
+  <h2>Why readers and watchers stay</h2>
+  <div class="grid">
+   <article class="card"><div class="icon" aria-hidden="true">🔎</div><h3>Smart discovery</h3><p>Browse by genre, mood or season and find hidden gems quickly.</p></article>
+   <article class="card"><div class="icon" aria-hidden="true">🔖</div><h3>Episode tracking</h3><p>Bookmark where you stopped and continue on any device.</p></article>
+   <article class="card"><div class="icon" aria-hidden="true">💬</div><h3>Spoiler-safe talk</h3><p>Join discussions that only reveal episodes you have finished.</p></article>
+  </div>
+ </section>
+
+ <section class="wrap" id="community">
+  <h2>Loved by our community</h2>
+  <div class="stats">
+   <p><strong data-count="12000">0</strong>titles</p>
+   <p><strong data-count="85000">0</strong>members</p>
+   <p><strong data-count="98">0</strong>% happy readers</p>
+  </div>
+  <figure class="card quote">
+   <blockquote aria-live="polite"><p id="quote">“I finally stopped losing track of which episode I was on.”</p></blockquote>
+   <figcaption id="author">Aiko, member since 2024</figcaption>
+  </figure>
+  <div class="controls" style="margin-top:1.2rem">
+   <button type="button" id="prev">Previous</button>
+   <button type="button" id="next">Next</button>
+  </div>
+ </section>
+
+ <section class="cta" id="join">
+  <div class="wrap">
+   <h2>Get your free library card</h2>
+   <p>Sign up and start your watchlist today.</p>
+   <form id="form" novalidate>
+    <label>Name<input id="name" name="name" autocomplete="name" required></label>
+    <label>Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+    <label>Favorite genre<select name="genre"><option>Adventure</option><option>Fantasy</option><option>Slice of life</option><option>Mecha</option></select></label>
+    <button class="primary" type="submit">Create my card</button>
+   </form>
+   <p id="status" role="status"></p>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>© <span id="year"></span> Tsukiyo Library</p>
+  <a href="#home">Back to top</a>
+ </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
