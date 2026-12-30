@@ -1,4 +1,3 @@
-
 :root{--bg:#f2f4ff;--card:#fff;--ink:#1b1844;--muted:#55527a;--pink:#ff5d8f;--sky:#6fd3f5;--sun:#ffd23f;color-scheme:light}
 :root[data-theme="dark"]{--bg:#131130;--card:#1f1c47;--ink:#f2f0ff;--muted:#bab6e0;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -56,3 +55,14 @@ button.pressed,.btn.pressed{transform:translateY(4px);box-shadow:inset 0 3px 6px
 .spine.pressed,.spine.pressed[aria-pressed="true"]{transform:translateY(-10px) scale(.96)}
 #menu{display:none}
 @media (max-width:760px){#menu{display:inline-block}}
+ 
+/* Decorative anime-style background */
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:url("background.svg") center/cover no-repeat;opacity:.2;pointer-events:none}
+:root[data-theme="dark"] body::before{opacity:.16}
+ 
+/* One background per book */
+body[data-bg="1"]::before{background-image:url("Dark gathering.svg")}
+body[data-bg="2"]::before{background-image:url("mairuma.svg")}
+body[data-bg="3"]::before{background-image:url("yohaji.svg")}
+body[data-bg="4"]::before{background-image:url("kemono jihen.svg")}
+body[data-bg="5"]::before{background-image:url("pmmm.svg")}
